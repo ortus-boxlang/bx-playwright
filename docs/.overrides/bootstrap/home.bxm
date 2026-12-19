@@ -251,6 +251,7 @@
 			<a class="bxh-brand" href="#variables.basePath#">#renderWordmark()#</a>
 			<nav class="bxh-navlinks">
 				<a href="#variables.basePath#getting-started/">Docs</a>
+				<bx:include template="includes/platform-menu.bxm">
 				<a href="#variables.basePath#testing/">Testing</a>
 				<a href="#variables.basePath#ai/">AI Agents</a>
 				<a href="#variables.basePath#cli/">CLI</a>
