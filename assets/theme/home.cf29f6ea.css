@@ -277,9 +277,15 @@
 	height: 16px;
 }
 
+/* The site has no burger menu: below 760px hide the text links but keep the Platform menu reachable */
 @media (max-width: 760px) {
-	.bxh-navlinks {
+	.bxh-navlinks > a,
+	.bxh-navcta .bxh-btn {
 		display: none;
+	}
+
+	.bxh-navrow {
+		gap: 12px;
 	}
 }
 
