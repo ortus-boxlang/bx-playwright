@@ -17,7 +17,8 @@ theme:
     wordmark: "assets/brand/bxplaywright-logo-horizontal.svg"
     wordmarkDark: "assets/brand/bxplaywright-logo-horizontal-dark.svg"
     favicon: "assets/favicon.png"
-extraCss: [assets/brand.css]
+extraCss: [assets/brand.css, assets/platform-menu.css]
+extraJs: [assets/platform-menu.js]
 search: true
 imageGallery: true
 mcp: true
